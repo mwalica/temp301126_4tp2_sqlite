@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme._66_temp301126_4tp2_sqlite">
         <activity
+            android:label="Dodaj notatkę"
+            android:parentActivityName=".MainActivity"
+            android:name=".AddActivity"
+            android:exported="false" />
+        <activity
+            android:label="Notatki"
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
